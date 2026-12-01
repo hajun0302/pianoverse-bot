@@ -16,7 +16,8 @@ function startBot() {
       'Origin': 'https://pianoverse.net',
       'Host': 'pianoverse.net',
       'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
-      'Cookie': '여기에_아까_넣었던_본인_쿠키값_붙여넣기'
+      'Cookie': '
+session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJteDFvM2d2OCIsImhhc2giOiJlNTFjN2JmMGZhYzRmNTA1ODE4NjcyYWQ1ODQwMDNkY2ZjMmQ5NjA4YjI0OTMxYWYxMWI2YjlmYzMyY2M1YmU3IiwiZ29vZ2xlSWQiOiIxMTY3ODIwMzc5MjQ3NTA0NjU4NTEiLCJwcm92aWRlciI6Imdvb2dsZSIsImlhdCI6MTc5NjEyNTEzNH0.sJiYbKJRrXGXh4u2mtLIa8-a9U16oPxPtSVcZwhq_SE; token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoYXNoIjoiZTUxYzdiZjBmYWM0ZjUwNTgxODY3MmFkNTg0MDAzZGNmYzJkOTYwOGIyNDkzMWFmMTFiNmI5ZmMzMmNjNWJlNyIsImlhdCI6MTc5NjEyODYwMX0.p988UjfPtynI3aZXRbehUK6Rm3LgD2pKAbTG4NbM0ME'
     }
   });
 
